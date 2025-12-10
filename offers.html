@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Crimson Resort & Spa</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Grandoria
+  * Template URL: https://bootstrapmade.com/grandoria-bootstrap-hotel-template/
+  * Updated: Jul 29 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="rooms-page">
+
+  <header id="header" class="header sticky-top">
+
+    <div class="branding d-flex align-items-cente">
+
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <!-- Uncomment the line below if you also wish to use an image logo -->
+          <!-- <img src="assets/img/logo.webp" alt=""> -->
+          <h1 class="sitename">CRIMSON</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Discover</a></li>
+            <li><a href="rooms.html">Stays</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li class="dropdown"><a href="#"><span>Pages</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="restaurant.html">Restaurant</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="booking.html">Booking</a></li>
+              </ul>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title light-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Offers</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Offers</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <section class="offers-tabs">
+  <div class="container">
+    <!-- Nav tabs -->
+    <ul class="nav nav-tabs justify-content-center" id="offersTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button" role="tab" aria-controls="all" aria-selected="true">All</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="room-tab" data-bs-toggle="tab" data-bs-target="#room" type="button" role="tab" aria-controls="room" aria-selected="false">Room Offers</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="fb-tab" data-bs-toggle="tab" data-bs-target="#fb" type="button" role="tab" aria-controls="fb" aria-selected="false">F & B Offers</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="spa-tab" data-bs-toggle="tab" data-bs-target="#spa" type="button" role="tab" aria-controls="spa" aria-selected="false">Spa & Leisure</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="activities-tab" data-bs-toggle="tab" data-bs-target="#activities" type="button" role="tab" aria-controls="activities" aria-selected="false">Activities Offer</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="event-tab" data-bs-toggle="tab" data-bs-target="#event" type="button" role="tab" aria-controls="event" aria-selected="false">Event Offers</button>
+      </li>
+    </ul>
+
+    <!-- Tab panes -->
+    <div class="tab-content mt-4" id="offersTabContent">
+    <!-- All -->
+<div class="tab-pane fade show active" id="all" role="tabpanel" aria-labelledby="all-tab">
+  <div class="row">
+
+    <!-- Offer Card 1 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A1.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>DAY IN PARADISE</h5>
+        <p>Spend a day in paradise with a day pass package that lets you enjoy the resort facilities, savor delectable food and refreshing drinks from Azure Beach Club. </p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=1'">View More</button>
+      </div>
+    </div>
+
+    <!-- Offer Card 2 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A2.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>CRIMZONE MEMBERSHIP</h5>
+        <p>Crimzone offers memberships for kids to enjoy the facility, activities, and seasonal programs on a monthly, bi-annual, or annual basis.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=2'">View More</button>
+      </div>
+    </div>
+
+    <!-- Offer Card 3 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A3.webp" alt="All Offers Package 1" class="offer-img" />
+        <h5>RESIDENT RATE</h5>
+        <p>Philippine residents can enjoy exclusive discounts on a tropical getaway with beaches, fine dining, and ultimate relaxation.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=3'">View More</button>
+      </div>
+    </div>
+
+    <!-- Offer Card 4 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A4.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>TROPICAL GETAWAY IN CRIMSON</h5>
+        <p>Enjoy a tropical escape at Crimson Resort & Spa Mactan with beautiful beaches and ocean views.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=4'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 5 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A5.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>FOAM.FIZZ.FUN</h5>
+        <p>Join the Foam Fizz Fun at Azure Beach Club, Crimson Resort & Spa Mactan, with vibrant foam and lively music.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=5'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 6 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A6.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>TWO FOR ONE</h5>
+        <p>Sip and celebrate with Two-for-One cocktails at Azure Beach Club’s Happy Hour in a lively beachside setting.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=6'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 7 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A7.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>ROMANTIC INDULGENCE</h5>
+        <p>Savor a Romantic Dinner at Crimson Resort & Spa Mactan in a charming tropical setting.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=7'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 8 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A8.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>CRIMZON DAY PASS</h5>
+        <p>Introducing the CRIMZONE DAY PASS at Crimson Resort and Spa Mactan's Crimzone Active Kids!</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=8'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 9 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A9.webp" alt="All Offers Package 1" class="offer-img" />
+        <h5>ISLAND HOPPING TOUR</h5>
+        <p>Embark on an unforgettable island-hopping adventure with our meticulously curated Island Hopping Tour. </p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=9'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 10 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A10.webp" alt="All Offers Package 1" class="offer-img" />
+        <h5>EASY, EV TRANSFERS</h5>
+        <p>Travel sustainably with our eco-friendly airport transfer, featuring green vehicles and carbon offset options.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=10'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 11 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A11.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>OMAKASE</h5>
+        <p>Indulge in a 8-course dining experience, crafted by the chef with the finest ingredients and culinary expertise.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=11'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 13 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A13.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>LIKE NO OTHER WELLNESS</h5>
+        <p>Escape to a sanctuary of serenity with Crimson’s Like No Other wellness package designed to nourish the body</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=12'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 14 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A14.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>LIKE NO OTHER HOLIDAY</h5>
+        <p>Make your escape truly unforgettable with Crimson’s Like No Other Holiday package</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=13'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 15 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A15.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>LIKE NO OTHER CULINARY STYLE</h5>
+        <p>Savor the flavors of indulgence with Crimson’s Like No Other Culinary Journey package</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=14'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 16 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A16.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>TANQUIL ESCAPE COLLECTION</h5>
+        <p>Spend a moment relaxing with your curated spa packages designed for rest and renewal.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=15'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 17 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A17.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>XV CRIMSON ESCAPE</h5>
+        <p>Celebrate our 15th year anniversary with a stay filled with comfort, flavor, and unforgettable moments. </p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=16'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 18 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A18.png" alt="All Offers Package 1" class="offer-img" />
+        <h5>ELEVATE</h5>
+        <p>day of dance and aerial workshops that inspire movement and creativity, ending with a captivating evening recital. </p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=17'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 19 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A19.png" alt="All Offers Package 1" class="offer-img" />
+        <h5>FIRDAY FILIPINO FEAST</h5>
+        <p>Enjoy a spread of savory mains, grilled specialties, and indulgent desserts</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=18'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 20 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A20.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>SUNSET.SMOKE.SIPS</h5>
+        <p>Turn your Saturday night into a beachside feast with the Azure BBQ Grill sizzling</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=19'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 21 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A21.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>YULETIME FLAVORS AT SAFFRON</h5>
+        <p>Gather with loved ones for a hearty holiday feast and enjoy meaningful moments.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=20'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 23 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A22.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>CENA DE NOCHE BUENA </h5>
+        <p>Six-course Spanish degustation, featuring seasonal creations that bring the flavors to your holiday table</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=21'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 24 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A23.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>BITES.BEATS.BLISS</h5>
+        <p>Step into an evening where the grill sets the tone and music keeps time.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=22'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 25 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A24.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>NEW YEAR'S EVE DINNER & PARTY</h5>
+        <p>Ring in joy to the countdown party the New Year at Crimson Resort and Spa Mactan. </p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=23'">View More</button>
+      </div>
+    </div>
+    <!-- Offer Card 25 -->
+    <div class="col-md-4">
+      <div class="offer-card">
+        <img src="assets/img/hotel/OFFER-A25.jpg" alt="All Offers Package 1" class="offer-img" />
+        <h5>12 DAYS OF CHRISTMAS</h5>
+        <p>Join the festive fun at Crimson Resort and Spa Mactan designed for the whole family.</p>
+        <button class="btn btn-view" onclick="location.href='offers-details.html?offer=24'">View More</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <!-- Room Offers -->
+      <div class="tab-pane fade" id="room" role="tabpanel" aria-labelledby="room-tab">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A3.webp" alt="All Offers Package 1" class="offer-img" />
+              <h5>RESIDENT RATE</h5>
+              <p>Philippine residents can enjoy exclusive discounts on a tropical getaway with beaches, fine dining, and relaxation.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=3'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A4.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>TROPICAL GETAWAY IN CRIMSON</h5>
+              <p>Enjoy a tropical escape at Crimson Resort & Spa Mactan with beautiful beaches and ocean views.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=4'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A13.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>LIKE NO OTHER WELLNESS</h5>
+              <p>Escape to a sanctuary of serenity with Crimson’s Like No Other wellness package designed to nourish the body</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=12'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A14.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>LIKE NO OTHER HOLIDAY</h5>
+              <p>Make your escape truly unforgettable with Crimson’s Like No Other Holiday package</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=13'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A15.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>LIKE NO OTHER CULINARY STYLE</h5>
+              <p>Savor the flavors of indulgence with Crimson’s Like No Other Culinary Journey package</p>
+             <button class="btn btn-view" onclick="location.href='offers-details.html?offer=14'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A17.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>XV CRIMSON ESCAPE</h5>
+              <p>Celebrate our 15th year anniversary with a stay filled with comfort, flavor, and unforgettable moments. </p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=16'">View More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- F & B Offers -->
+      <div class="tab-pane fade" id="fb" role="tabpanel" aria-labelledby="fb-tab">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A1.jpg" alt="All Offers Package 1" class="offer-img" />
+               <h5>DAY IN PARADISE</h5>
+              <p>Spend a day in paradise with a day pass package that lets you enjoy the resort facilities, savory food and refreshing drinks from Azure Beach Club. </p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=1'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A5.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>FOAM.FIZZ.FUN</h5>
+              <p>Join the Foam Fizz Fun at Azure Beach Club, Crimson Resort & Spa Mactan, with vibrant foam and lively music.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=5'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A6.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>TWO FOR ONE</h5>
+              <p>Sip and celebrate with Two-for-One cocktails at Azure Beach Club’s Happy Hour in a lively beachside setting.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=6'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A7.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>ROMANTIC INDULGENCE</h5>
+              <p>Savor a Romantic Dinner at Crimson Resort & Spa Mactan in a charming tropical setting.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=7'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A11.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>OMAKASE</h5>
+              <p>Indulge in a 8-course dining experience, crafted by the chef with the finest ingredients and culinary expertise.</p>
+               <button class="btn btn-view" onclick="location.href='offers-details.html?offer=11'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A19.png" alt="All Offers Package 1" class="offer-img" />
+              <h5>FIRDAY FILIPINO FEAST</h5>
+              <p>Enjoy a spread of savory mains, grilled specialties, and indulgent desserts</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=18'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A20.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>SUNSET.SMOKE.SIPS</h5>
+              <p>Turn your Saturday night into a beachside feast with the Azure BBQ Grill sizzling</p>
+             <button class="btn btn-view" onclick="location.href='offers-details.html?offer=19'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A21.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>YULETIME FLAVORS AT SAFFRON</h5>
+              <p>Gather with loved ones for a hearty holiday feast and enjoy meaningful moments.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=20'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A22.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>CENA DE NOCHE BUENA </h5>
+              <p>Six-course Spanish degustation, featuring seasonal creations that bring the flavors to your holiday table</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=21'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A23.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>BITES.BEATS.BLISS</h5>
+              <p>Step into an evening where the grill sets the tone and music keeps time.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=22'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A24.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>NEW YEAR'S EVE DINNER & PARTY</h5>
+              <p>Ring in joy to the countdown party the New Year at Crimson Resort and Spa Mactan. </p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=23'">View More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spa & Leisure -->
+      <div class="tab-pane fade" id="spa" role="tabpanel" aria-labelledby="spa-tab">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A1.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>DAY IN PARADISE</h5>
+              <p>Spend a day in paradise with a day pass package that lets you enjoy the resort facilities, savor delectable food and refreshing drinks from Azure Beach Club. </p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=1'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A5.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>FOAM.FIZZ.FUN</h5>
+              <p>Join the Foam Fizz Fun at Azure Beach Club, Crimson Resort & Spa Mactan, with vibrant foam and lively music.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=5'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A8.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>CRIMZON DAY PASS</h5>
+              <p>Introducing the CRIMZONE DAY PASS at Crimson Resort and Spa Mactan's Crimzone Active Kids!</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=8'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A9.webp" alt="All Offers Package 1" class="offer-img" />
+              <h5>ISLAND HOPPING TOUR</h5>
+              <p>Embark on an unforgettable island-hopping adventure with our meticulously curated Island Hopping Tour. </p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=9'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A10.webp" alt="All Offers Package 1" class="offer-img" />
+              <h5>EASY, EV TRANSFERS</h5>
+              <p>Travel sustainably with our eco-friendly airport transfer, featuring green vehicles and carbon offset options.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=10'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A16.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>TANQUIL ESCAPE COLLECTION</h5>
+              <p>Spend a moment relaxing with your curated spa packages designed for rest and renewal.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=15'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A18.png" alt="All Offers Package 1" class="offer-img" />
+              <h5>ELEVATE</h5>
+              <p>day of dance and aerial workshops that inspire movement and creativity, ending with a captivating evening recital. </p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=17'">View More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Activities Offer -->
+      <div class="tab-pane fade" id="activities" role="tabpanel" aria-labelledby="activities-tab">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A2.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>CRIMZONE MEMBERSHIP</h5>
+              <p>Crimzone offers memberships for kids to enjoy the facility, activities, and seasonal programs on a monthly, bi-annual, or annual basis.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=2'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A25.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>12 DAYS OF CHRISTMAS</h5>
+              <p>Join the festive fun at Crimson Resort and Spa Mactan designed for the whole family.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=24'">View More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event Offers -->
+      <div class="tab-pane fade" id="event" role="tabpanel" aria-labelledby="event-tab">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A22.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>CENA DE NOCHE BUENA </h5>
+              <p>Six-course Spanish degustation, featuring seasonal creations that bring the flavors to your holiday table</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=21'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A23.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>BITES.BEATS.BLISS</h5>
+              <p>Step into an evening where the grill sets the tone and music keeps time.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=22'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A24.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>NEW YEAR'S EVE DINNER & PARTY</h5>
+              <p>Ring in joy to the countdown party the New Year at Crimson Resort and Spa Mactan. </p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=23'">View More</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-card">
+              <img src="assets/img/hotel/OFFER-A25.jpg" alt="All Offers Package 1" class="offer-img" />
+              <h5>12 DAYS OF CHRISTMAS</h5>
+              <p>Join the festive fun at Crimson Resort and Spa Mactan designed for the whole family.</p>
+              <button class="btn btn-view" onclick="location.href='offers-details.html?offer=24'">View More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  </main>
+
+  <div class="copyright">
+  <div class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+    <div class="d-flex flex-column align-items-center align-items-lg-start">
+      <div>
+        © Copyright <strong><span>MyWebsite</span></strong>. All Rights Reserved
+      </div>
+    </div>
+  </div>
+</div>
+          <div class="credits">
+            <!-- All the links in the footer should remain intact. -->
+            <!-- You can delete the links only if you purchased the pro version. -->
+            <!-- Licensing information: https://bootstrapmade.com/license/ -->
+            <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/herobiz-bootstrap-business-template/ -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

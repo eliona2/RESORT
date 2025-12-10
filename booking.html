@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Room Details - Grandoria Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Grandoria
+  * Template URL: https://bootstrapmade.com/grandoria-bootstrap-hotel-template/
+  * Updated: Jul 29 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="rooms-page">
+
+  <header id="header" class="header sticky-top">
+
+    <div class="branding d-flex align-items-cente">
+
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <!-- Uncomment the line below if you also wish to use an image logo -->
+          <!-- <img src="assets/img/logo.webp" alt=""> -->
+          <h1 class="sitename">CRIMSON</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Discover</a></li>
+            <li><a href="rooms.html">Stays</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li class="dropdown"><a href="#"><span>Pages</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="restaurant.html">Restaurant</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="booking.html">Booking</a></li>
+              </ul>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title light-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Booking</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Booking</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="reservation-wrapper">
+
+          <div class="reservation-header text-center" data-aos="fade-up" data-aos-delay="200">
+            <h2>Reserve Your Stay</h2>
+            <p class="lead">Experience unmatched hospitality with our streamlined booking process</p>
+          </div>
+
+          <div class="booking-grid">
+
+            <div class="booking-form-section" data-aos="fade-right" data-aos-delay="300">
+              <div class="form-container">
+                <form class="reservation-form" action="https://formspree.io/f/mvgewqnr" method="POST">
+
+                  <div class="form-section">
+                    <h4>Booking Details</h4>
+                    <div class="form-grid">
+                      <div class="form-group">
+                        <label for="arrival-date" class="form-label">Arrival Date</label>
+                        <input type="date" class="form-control" id="arrival-date" name="arrival_date" required="">
+                      </div>
+                      <div class="form-group">
+                        <label for="departure-date" class="form-label">Departure Date</label>
+                        <input type="date" class="form-control" id="departure-date" name="departure_date" required="">
+                      </div>
+                      <div class="form-group">
+                        <label for="guest-count" class="form-label">Total Guests</label>
+                        <select class="form-select" id="guest-count" name="guest_count" required="">
+                          <option value="">Choose guests</option>
+                          <option value="1">1 Guest</option>
+                          <option value="2">2 Guests</option>
+                          <option value="3">3 Guests</option>
+                          <option value="4">4 Guests</option>
+                          <option value="5">5+ Guests</option>
+                        </select>
+                      </div>
+                      <div class="form-group">
+                        <label for="room-count" class="form-label">Total Rooms</label>
+                        <select class="form-select" id="room-count" name="room_count" required="">
+                          <option value="">Choose rooms</option>
+                          <option value="1">1 Room</option>
+                          <option value="2">2 Rooms</option>
+                          <option value="3">3 Rooms</option>
+                          <option value="4">4+ Rooms</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-section">
+                    <h4>Room Preferences</h4>
+                    <div class="form-group">
+                      <label for="accommodation-type" class="form-label">Accommodation Type</label>
+                      <select class="form-select" id="accommodation-type" name="accommodation_type">
+                        <option value="">No preference</option>
+                        <option value="classic">Deluxe Room</option>
+                        <option value="premium">Deluxe Garden</option>
+                        <option value="junior-suite">Private Pool Villa</option>
+                        <option value="luxury-suite">Beach Casita</option>
+                        <option value="penthouse">Beach Villa</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="additional-notes" class="form-label">Additional Requirements</label>
+                      <textarea class="form-control" id="additional-notes" name="additional_notes" rows="3" placeholder="Please specify any special arrangements or preferences..."></textarea>
+                    </div>
+                  </div>
+
+                  <div class="form-section">
+                    <h4>Guest Information</h4>
+                    <div class="form-grid">
+                      <div class="form-group full-width">
+                        <label for="primary-guest" class="form-label">Primary Guest Name</label>
+                        <input type="text" class="form-control" id="primary-guest" name="primary_guest" required="">
+                      </div>
+                      <div class="form-group">
+                        <label for="contact-email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="contact-email" name="contact_email" required="">
+                      </div>
+                      <div class="form-group">
+                        <label for="contact-phone" class="form-label">Contact Number</label>
+                        <input type="tel" class="form-control" id="contact-phone" name="contact_phone" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                      <i class="bi bi-calendar-plus me-2"></i>
+                      Submit Reservation Request
+                    </button>
+                  </div>
+
+                </form>
+              </div>
+            </div>
+
+            <div class="hotel-showcase" data-aos="fade-left" data-aos-delay="400">
+              <div class="showcase-image">
+                <img src="assets/img/hotel/showcase-1.webp" alt="Hotel luxury showcase" class="img-fluid">
+              </div>
+
+              <div class="hotel-highlights">
+                <h3>Why Choose Crimson Resort & Spa</h3>
+                <div class="highlights-grid">
+                  <div class="highlight-item">
+                    <div class="highlight-icon">
+                      <i class="bi bi-flower2"></i>
+                    </div>
+                    <div class="highlight-content">
+                      <h5>Award-winning Spa & Wellness</h5>
+                      <p>Crimson’s Aum Spa provides highly rated, relaxing treatments in a peaceful setting.</p>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <div class="highlight-icon">
+                      <i class="bi bi-house-door"></i>
+                    </div>
+                    <div class="highlight-content">
+                      <h5>Luxury Accommodations & Private-Pool Villas</h5>
+                      <p>Offers spacious, stylish accommodations, including villas with private plunge or full pools.</p>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <div class="highlight-icon">
+                      <i class="bi bi-sunset"></i>
+                    </div>
+                    <div class="highlight-content">
+                      <h5>Private Beach & Scenic Oceanfront Setting</h5>
+                      <p>Features an infinity pool, fitness center, water sports, and dedicated kids’ facilities.</p>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <div class="highlight-icon">
+                      <i class="bi bi-heart-pulse"></i>
+                    </div>
+                    <div class="highlight-content">
+                      <h5>Top-Notch Facilities & Activities for All Ages</h5>
+                      <p>Has its own quiet beachfront and beautifully maintained oceanfront surroundings.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="booking-guarantees">
+                <div class="guarantee-item">
+                  <i class="bi bi-shield-lock"></i>
+                  <span>No Hidden Fees</span>
+                </div>
+                <div class="guarantee-item">
+                  <i class="bi bi-box-arrow-in-right"></i>
+                  <span>Hassle-Free Check-In</span>
+                </div>
+                <div class="guarantee-item">
+                  <i class="bi bi-telephone"></i>
+                  <span>24/7 Support</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Booking Section -->
+
+  </main>
+
+  </main>
+    <div class="copyright">
+  <div class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+    <div class="d-flex flex-column align-items-center align-items-lg-start">
+      <div>
+        © Copyright <strong><span>MyWebsite</span></strong>. All Rights Reserved
+      </div>
+    </div>
+  </div>
+</div>
+          <div class="credits">
+            <!-- All the links in the footer should remain intact. -->
+            <!-- You can delete the links only if you purchased the pro version. -->
+            <!-- Licensing information: https://bootstrapmade.com/license/ -->
+            <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/herobiz-bootstrap-business-template/ -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+document.getElementById('bookingForm').addEventListener('submit', function(e) {
+  e.preventDefault(); // prevent default submission
+
+  const form = this;
+
+  fetch(form.action, {
+    method: form.method,
+    body: new FormData(form),
+    headers: { 'Accept': 'application/json' }
+  })
+  .then(response => {
+    if (response.ok) {
+      alert("Thank you! Your reservation request has been submitted.");
+      form.reset();
+    } else {
+      alert("Oops! There was a problem submitting your form.");
+    }
+  })
+  .catch(error => {
+    alert("Oops! There was a problem submitting your form.");
+  });
+});
+</script>
+
+</body>
+
+</html>
